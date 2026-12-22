@@ -71,7 +71,7 @@ The automated self-check is not the final workshop grade.
 - E15 is valid in Silver but arrived too late for the 09:00 UTC Gold snapshot.
 
 ## How to Run
-1. Open Madd.ipynb in Google Colab.
+1. Open Madad.ipynb in Google Colab
 2. Select a fresh CPU runtime.
 3. Run the Setup cell.
 4. Execute Day 1, Day 2 and Day 3 in order.
